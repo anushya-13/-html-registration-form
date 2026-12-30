@@ -1,0 +1,125 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration</title>
+    <link rel="stylesheet" href="register.css">
+</head>
+<body>
+
+    <h1>Student Registration Form</h1>
+
+    <form>
+        <label>Full Name:</label>
+        <input type="text" name="name"
+               placeholder="Enter your name"
+               required minlength="3">
+        <br><br>
+
+        <label>Email:</label>
+        <input type="email" name="email"
+               placeholder="Enter your email"
+               required>
+        <br><br>
+
+        <label>Password:</label>
+        <input type="password" name="password"
+               minlength="8" required>
+        <br><br>
+
+        <label>Phone Number:</label>
+        <input type="tel" name="phone"
+               pattern="[0-9]{10}"
+               placeholder="10 digit number"
+               required>
+        <br><br>
+
+        <label>Date of Birth:</label>
+        <input type="date" name="dob" required>
+        <br><br>
+
+        <label>Gender:</label>
+        <input type="radio" name="gender" value="Male" required> Male
+        <input type="radio" name="gender" value="Female"> Female
+        <br><br>
+
+        <label>Department:</label>
+        <select name="department" required>
+            <option value="">Select Department</option>
+            <option>IT</option>
+            <option>CSE</option>
+            <option>ECE</option>
+            <option>EEE</option>
+        </select>
+        <br><br>
+
+        <input type="checkbox" required>
+        I agree to the terms and conditions.
+        <br><br>
+
+        <button type="submit">Register</button>
+        <button type="reset">Reset</button>
+    </form>
+
+    <hr>
+
+    <h1>Weekly Class Schedule</h1>
+
+    <table border="1" cellpadding="10">
+
+        <thead>
+            <tr>
+                <th scope="col">Day</th>
+                <th scope="col">9-10 AM</th>
+                <th scope="col">10-11 AM</th>
+                <th scope="col">11-12 PM</th>
+                <th scope="col">12-1 PM</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <th scope="row">Monday</th>
+                <td>HTML</td>
+                <td>CSS</td>
+                <td>Python</td>
+                <td rowspan="5">Lunch</td>
+            </tr>
+
+            <tr>
+                <th scope="row">Tuesday</th>
+                <td>Java</td>
+                <td>HTML</td>
+                <td>SQL</td>
+            </tr>
+
+            <tr>
+                <th scope="row">Wednesday</th>
+                <td>Python</td>
+                <td>CSS</td>
+                <td>Java</td>
+            </tr>
+
+            <tr>
+                <th scope="row">Thursday</th>
+                <td>SQL</td>
+                <td>Python</td>
+                <td>HTML</td>
+            </tr>
+
+            <tr>
+                <th scope="row">Friday</th>
+                <td>CSS</td>
+                <td>Java</td>
+                <td>SQL</td>
+            </tr>
+
+            <tr>
+                <th colspan="5">Saturday - Holiday</th>
+            </tr>
+        </tbody>
+
+    </table>
+
+</body>
+</html>
